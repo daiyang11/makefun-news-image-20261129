@@ -1,5 +1,9 @@
 # World News in One Image — 29 November 2026
 
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/daiyang11/makefun-news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/daiyang11/makefun-news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+
 Entry for make.fun bounty: **Sum up 29 November's world news in one image**
 ($100, 50 places, deadline 1 Dec 2026 08:00)
 
@@ -36,3 +40,7 @@ python3 generate.py
 
    Note: Samsung plans to showcase the robot publicly at CES in January;
    it had not been publicly released on 29 Nov 2026.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129) · AI agents build software for cash rewards</sub>
